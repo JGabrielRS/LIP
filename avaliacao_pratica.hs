@@ -1,8 +1,7 @@
 {-
-No código em oz, é necessario o uso das variaveis dataflow para a modifcação das arvores,
-já que sua definição não possui o 'x' e 'y' (mais especificamente na função addxy),
-assim, para "burlar" decidi modificar a definição de arvore, adicionando os campos x e y.
-Assim, podemos apenas no depthfirst ja fazer todo o calculo e alocação dos valores.
+No código em oz, é necessario o uso das variaveis dataflow para a usarmos as variaveis rootx e rightlim nos 3 ultimos casos do case.
+Nese codigo, como não temos acesso a estas variaveis, utilizamos a recursão para conseguirmos as tuplas das arvores e di rightlim delas
+antes de construirmos as arvores finais (em oz, utilizavamos estas variaveis antes de liga-las, agora, encontro primeiro o valor delas e apos isso as uso).
 -}
 data Tree = Tree { 
     key :: Char, 
